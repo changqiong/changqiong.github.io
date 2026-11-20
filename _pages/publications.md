@@ -34,6 +34,16 @@ redirect_from:
 
 ## Journal
 
+
+<div class="pub-item">
+  <span class="pub-num">J11</span>
+  <div class="pub-content">
+    <div class="pub-title"><span class="pub-logo acm">TACO</span>An Embedded GPU Execution Framework for Rectangular Window-Based Local Aggregation</div>
+    <div class="pub-authors">Xiang Li, <strong>Qiong Chang*</strong>, Yun Li, Jun Miyazaki</div>
+    <div class="pub-venue">ACM Transactions on Architecture and Code Optimization, 2026</div>
+  </div>
+</div>
+
 <div class="pub-item">
   <span class="pub-num">J10</span>
   <div class="pub-content">
