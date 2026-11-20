@@ -41,7 +41,7 @@ I am an assistant professor at the Institute of Science Tokyo (formerly Tokyo In
 <div class="hp-news-list">
   <div class="hp-news-item">
     <span class="hp-news-date">Nov 2026</span>
-    <div class="hp-news-text">Paper <em>"An Embedded GPU Execution Framework for Rectangular Window-Based Local Aggregation"</em> accepted to <a href=""https://dl.acm.org/journal/taco">TACO'26</a></div>
+    <div class="hp-news-text">Paper <em>"An Embedded GPU Execution Framework for Rectangular Window-Based Local Aggregation"</em> accepted to <a href="https://dl.acm.org/journal/taco">TACO'26</a></div>
   </div>
   <div class="hp-news-item">
     <span class="hp-news-date">May 2026</span>
